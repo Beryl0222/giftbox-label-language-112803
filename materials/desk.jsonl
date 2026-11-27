@@ -1,0 +1,16 @@
+{"id":"P01","kind":"供应商配料书","body":"晨禾杏酱，配料杏、糖。上述果酱原配方未加坚果。与含杏仁产品共线，可能接触。","attrs":{"supplier":"晨禾","item":"JA-1","effective":"2026-01-01"}}
+{"id":"P02","kind":"供应商配料书","body":"柳岸杏酱。配料杏、糖、杏仁碎。与其他坚果接触情况未提交。","attrs":{"supplier":"柳岸","item":"JA-2","effective":"2026-01-01"}}
+{"id":"P03","kind":"供应商配料书","body":"松桥果饼原配料见表。表下注：甲型不含坚果，乙型含腰果。甲型生产接触情况未提供。","attrs":{"supplier":"松桥","item":"CB-0","effective":"2026-01-01","types":["甲","乙"]}}
+{"id":"P04","kind":"供应商配料书","body":"溪竹鲜果盘。鲜梨、橘，不含本计划列举的两种坚果，包装线也不接触。","attrs":{"supplier":"溪竹","item":"FR-1","effective":"2026-01-01"}}
+{"id":"X01","kind":"配法","body":"迎春礼盒 鲜果款，配晨禾杏酱和溪竹鲜果盘。","refs":["P01","P04"],"attrs":{"combo":"春鲜","parts":["JA-1","FR-1"]}}
+{"id":"X02","kind":"配法","body":"迎春礼盒 糕点款，配晨禾杏酱和松桥果饼甲型。","refs":["P01","P03"],"attrs":{"combo":"春饼","parts":["JA-1","CB-0:甲"]}}
+{"id":"X03","kind":"配法","body":"山居礼盒 糕点款，用柳岸杏酱与松桥果饼乙型。","refs":["P02","P03"],"attrs":{"combo":"山饼","parts":["JA-2","CB-0:乙"]}}
+{"id":"Z01","kind":"中文稿","body":"短说明：全盒不含坚果。明细：春鲜含杏酱，生产可能接触杏仁；春饼由杏酱和甲型果饼组成。","refs":["X01","X02"],"attrs":{"page":"迎春商品页","lang":"zh","layer":"短说明和明细","status":"已发"}}
+{"id":"T01","kind":"英文稿","body":"The assorted box is nut-free. Spring Fruit contains almonds. The Spring Cake option is available on the same page.","refs":["Z01","X01","X02"],"attrs":{"page":"迎春商品页","lang":"en","layer":"短说明和明细","status":"待交付"}}
+{"id":"Z02","kind":"中文稿","body":"山饼配柳岸杏酱和乙型果饼。含杏仁与腰果。其他接触风险暂无资料。","refs":["X03","P02","P03"],"attrs":{"page":"山居商品页","lang":"zh","layer":"配料明细","status":"已发"}}
+{"id":"T02","kind":"英文稿","body":"The Mountain Cake option contains almonds and cashews. No other contact information has been supplied.","refs":["Z02","X03"],"attrs":{"page":"山居商品页","lang":"en","layer":"配料明细","status":"已发"}}
+{"id":"E01","kind":"渠道回执","body":"春鲜、春饼已按中文页一月稿上线，英文替换待渠道确认。","refs":["Z01","T01","X01","X02"],"attrs":{"issued":"2026-01-19","channel":"礼属网","edition":"一月","active":true}}
+{"id":"E02","kind":"渠道回执","body":"山饼按两种语言的详单上线。搜索页不显示额外声明。","refs":["Z02","T02","X03"],"attrs":{"issued":"2026-01-19","channel":"礼属网","edition":"一月","active":true}}
+{"id":"C01","kind":"更正通知","body":"从二月供货起，晨禾杏酱 JA-1 实际加入杏仁碎。仅替换晨禾该品的配料，非柳岸材料。","refs":["P01"],"attrs":{"effective":"2026-02-01","supplier":"晨禾","replaces":["P01"]}}
+{"id":"C02","kind":"供应商说明","body":"经销员称这批果饼都不含坚果，未说明甲乙型或可追溯来源。","refs":["P03"],"attrs":{"effective":"2026-02-02","supplier":"松桥"}}
+{"id":"RULE","kind":"说明口径","body":"合成目录中的坚果范围为杏仁、腰果。明确含有、可能接触、明确排除及未知需分别表达，门店稿只用于演练。","attrs":{"substances":["杏仁","腰果"]}}
